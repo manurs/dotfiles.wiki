@@ -2,6 +2,7 @@
 Cuando conky es utilizado en un nuevo equipio requiere:
 - Ajustar numero de CPUs
 - Ajustar las posiciones de los iconos del tiempo en cada pantalla
+- Pueder ser necesario crear los archivos ~/.cache/weather.xml y ~/.cache/weather_aux.xml
 - Configurar tiempo de refresco del tiempo
   - Ajustar cada cuanto se consulta a yahoo (a)
   - Ajustar cada cuanto se comprueba la validez de los datos de yahoo para realizar cambio definitivo (b)
