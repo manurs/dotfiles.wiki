@@ -1,4 +1,4 @@
-##Temas
+#Temas
 
 ####XFCE
 
@@ -88,7 +88,7 @@ Multitarea --> super
     Manera B)
         - en teclado: skippy-xd
 
-###Apps interesantes
+##Apps interesantes
 
 Twitter:	
  - Birdie
@@ -106,13 +106,13 @@ Calendario:
 
 ##Mas
 
-###fish o bash clasica como predeterminada
+####fish o bash clasica como predeterminada
 
 chsh -s /usr/bin/fish
 
 chsh -s /bin/bash
 
-###optimizar ordenadores con ssd
+####optimizar ordenadores con ssd
 
 https://slimbook.es/tutoriales/linux/93-optimizar-nuestro-ssd-en-linux
 	
