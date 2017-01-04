@@ -65,9 +65,9 @@ Control + alt gr --> start touchopad
 
 La orden es: xinput set-prop 10 "Device Enabled" 1
 
-10 sacar de: xinput list
+- 10 sacar de: xinput list
 
-1: on; 0: off
+- 1: on; 0: off
 
 ###CAMBIOS PARA XFCE (en teclado)
 
