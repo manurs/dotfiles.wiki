@@ -21,7 +21,7 @@ DockbarX
 ####UNITY
 usar: unity tweak tool
 
-##Atajos
+#Atajos
 
 Control + Super --> Launcher
 
@@ -88,7 +88,7 @@ Multitarea --> super
     Manera B)
         - en teclado: skippy-xd
 
-##Apps interesantes
+#Apps interesantes
 
 Twitter:	
  - Birdie
@@ -104,7 +104,7 @@ Juegos:
 Calendario: 
  - gcalcli (https://github.com/insanum/gcalcli) 
 
-##Mas
+#Mas
 
 ####fish o bash clasica como predeterminada
 
