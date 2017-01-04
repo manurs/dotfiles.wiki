@@ -1,6 +1,6 @@
 ##Temas
 
-###XFCE
+####XFCE
 
 Tema:
  - radiance flat aqua pro
@@ -18,7 +18,7 @@ Color barra superior: #2F2F66
 
 DockbarX
 
-###UNITY
+####UNITY
 usar: unity tweak tool
 
 ##Atajos
@@ -59,17 +59,19 @@ Control + Tab --> Pestañas app
 
 Alt + Tab --> Apps
 
-Control + Shift derecho --> parar touchopad
+Bloquear touchpad
 
-Control + alt gr --> start touchopad
+- Control + Shift derecho --> parar touchopad
 
-La orden es: xinput set-prop 10 "Device Enabled" 1
+- Control + alt gr --> start touchopad
 
-- 10 sacar de: xinput list
+- La orden es: xinput set-prop 10 "Device Enabled" 1
 
-- 1: on; 0: off
+  - 10 sacar de: xinput list
 
-###CAMBIOS PARA XFCE (en teclado)
+  - 1: on; 0: off
+
+###Cambios para XFCE (en teclado)
 
 Launcher --> ctrl + super
 
@@ -99,18 +101,18 @@ Juegos:
  - chromium 
  - tee words
  
- Calendario: 
+Calendario: 
  - gcalcli (https://github.com/insanum/gcalcli) 
 
 ##Mas
 
---fish o bash clasica como predeterminada
+###fish o bash clasica como predeterminada
 
 chsh -s /usr/bin/fish
 
 chsh -s /bin/bash
 
---optimizar ordenadores con ssd
+###optimizar ordenadores con ssd
 
 https://slimbook.es/tutoriales/linux/93-optimizar-nuestro-ssd-en-linux
 	
@@ -118,13 +120,13 @@ https://slimbook.es/tutoriales/linux/93-optimizar-nuestro-ssd-en-linux
 
 (no olvidar los update)
 
-Iconos:
+###Iconos:
 
 sudo apt-add-repository ppa:numix/ppa
 
 sudo apt-get install numix-icon-theme-circle
 
-Temas:
+###Temas:
 
 sudo apt-add-repository ppa:ravefinity-project/ppa
 
