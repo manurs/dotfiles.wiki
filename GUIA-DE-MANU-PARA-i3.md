@@ -1,4 +1,4 @@
-#Atajaos
+##Atajos
 
 - Super + enter -> terminal
 - Super + flechas -> Moverte entre areas
@@ -16,7 +16,7 @@
 
 - Super + Shift + e -> salir de i3
 
-#MAS
+##MAS
 
 El tema se cambia instalando: lxappearance
 Con ese programa ya se cambia
@@ -25,7 +25,7 @@ Como explorador recomiendo thunar
 Ruta de config: ~/.config/i3/config
 Ruta de i3status(la barra de abajo): /etc/i3status.conf 
 
-#CONFLICTOS
+##CONFLICTOS
 
 Junto con ubuntu 16.04 (unity 7) parece que ha ido todo bien
 
