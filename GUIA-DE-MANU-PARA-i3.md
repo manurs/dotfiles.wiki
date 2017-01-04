@@ -4,23 +4,18 @@
 - Super + flechas -> Moverte entre areas
 - Super + shift + flechas -> Mover la ventana a otro area
 - Super + d -> abrir app
-	
 - Super e/s/w -> cambiar estilo del area
 - Super + f -> fullscreen
 - Super + shift + q -> cerrar
-
 - Super + numero -> escritorio
 - Super + shift + numero -> mover a escritorio
 - Super + b -> ultimo escritorio
 - Super + Ctrl + der/izq -> next/prev escritorio
-
 - Super + Shift + e -> salir de i3
 
 ##Más
 
-El tema se cambia instalando: lxappearance
-
-Con ese programa ya se cambia
+El tema se cambia instalando: lxappearance (con ese programa ya se cambia)
 
 Como explorador recomiendo thunar
 
