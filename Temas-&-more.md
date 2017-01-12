@@ -21,19 +21,17 @@ DockbarX
 ####UNITY
 usar: unity tweak tool
 
-#Atajos propios
+#Atajos
 
 Control + Super --> Drop terminal
 
 Control + Espacio --> Launcher (albert)
 
-#Atajos general
-
 Alt + F4 --> Cerrar ventana
 
 F11 --> Pantalla completa
 
-#Atajos xfce
+##Atajos xfce
 
 Alt + Espacio --> Opciones de pestaña
 
@@ -57,7 +55,7 @@ Control + Alt + fn + Flechas --> Mover app entre escritorios
 
 Control + Fx --> Moverse a escritorio x
 
-#Atajo unity
+##Atajo unity
 
 Control + alt + shift + flechas --> mover app
 
@@ -65,7 +63,7 @@ Contro + super + flechas --> ajustar app a un lado
 
 Super + numero --> atajo a esa app
 
-##Bloquear touchpad
+#Bloquear touchpad
 
 - Control + Shift derecho --> parar touchopad
 
@@ -77,7 +75,7 @@ Super + numero --> atajo a esa app
 
   - 1: on; 0: off
 
-###Cambios
+#Cosas
 
 Launcher --> https://albertlauncher.github.io (ctrl + espacio)
 
@@ -122,7 +120,7 @@ chsh -s /bin/bash
 
 https://slimbook.es/tutoriales/linux/93-optimizar-nuestro-ssd-en-linux
 	
-##Añadir los temas
+#Añadir los temas
 
 (no olvidar los update)
 
