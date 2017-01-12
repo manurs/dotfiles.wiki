@@ -21,15 +21,21 @@ DockbarX
 ####UNITY
 usar: unity tweak tool
 
-#Atajos
+#Atajos propios
 
-Control + Super --> Launcher
+Control + Super --> Drop terminal
 
-Control + Espacio --> Drop terminal
+Control + Espacio --> Launcher (albert)
 
-Alt + Espacio --> Opciones de pestaña
+#Atajos general
 
 Alt + F4 --> Cerrar ventana
+
+F11 --> Pantalla completa
+
+#Atajos xfce
+
+Alt + Espacio --> Opciones de pestaña
 
 Alt + F5 --> Maximizar horizontal
 
@@ -39,12 +45,6 @@ Alt + F9 --> Minimizar
 
 Control + Alt + Enter --> Maximixar
 
-Alt + F10 --> Maximizar
-
-Alt + F11 --> Pantalla completa
-
-Control + Alt + Inicio/Fin/n --> Mover app
-
 Control + Alt + W/S/A/D --> Colocacion app a media pantalla
 
 Control + Alt + O/P/L/Ñ --> Colocacion app a cuarto de pantalla
@@ -53,13 +53,19 @@ Control + Alt + Espacio --> Escritorio
 
 Control + Alt + Flechas --> Moverse entre escritorios
 
+Control + Alt + fn + Flechas --> Mover app entre escritorios
+
 Control + Fx --> Moverse a escritorio x
 
-Control + Tab --> Pestañas app
+#Atajo unity
 
-Alt + Tab --> Apps
+Control + alt + shift + flechas --> mover app
 
-Bloquear touchpad
+Contro + super + flechas --> ajustar app a un lado
+
+Super + numero --> atajo a esa app
+
+##Bloquear touchpad
 
 - Control + Shift derecho --> parar touchopad
 
@@ -71,9 +77,9 @@ Bloquear touchpad
 
   - 1: on; 0: off
 
-###Cambios para XFCE (en teclado)
+###Cambios
 
-Launcher --> ctrl + super
+Launcher --> https://albertlauncher.github.io (ctrl + espacio)
 
 Consola flotante --> ctrl + space (xfce4-terminal --drop-down)
 
