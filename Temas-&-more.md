@@ -4,7 +4,7 @@
 
 Tema:
  - radiance flat aqua pro
- - arc
+ - arc (o adapta)
 
 Iconos: numix circle
 
@@ -145,3 +145,7 @@ sudo apt-get install flattastic-suite
 https://github.com/horst3180/arc-theme
 
 http://gnome-look.org/content/show.php/Ultra-Flat?content=167473
+
+https://github.com/adapta-project/adapta-gtk-theme
+
+https://launchpad.net/~tista/+archive/ubuntu/adapta
