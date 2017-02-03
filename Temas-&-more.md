@@ -149,3 +149,6 @@ http://gnome-look.org/content/show.php/Ultra-Flat?content=167473
 https://github.com/adapta-project/adapta-gtk-theme
 
 https://launchpad.net/~tista/+archive/ubuntu/adapta
+
+https://snwh.org/paper/download
+
