@@ -1,6 +1,6 @@
-#Temas
+# Temas
 
-####XFCE
+#### XFCE
 
 Tema:
  - radiance flat aqua pro
@@ -18,10 +18,10 @@ Color barra superior: #2F2F66
 
 DockbarX
 
-####UNITY
+#### UNITY
 usar: unity tweak tool
 
-#Atajos
+# Atajos
 
 Control + Super --> Drop terminal
 
@@ -31,7 +31,7 @@ Alt + F4 --> Cerrar ventana
 
 F11 --> Pantalla completa
 
-##Atajos xfce
+## Atajos xfce
 
 Alt + Espacio --> Opciones de pestaña
 
@@ -55,7 +55,7 @@ Control + Alt + fn + Flechas --> Mover app entre escritorios
 
 Control + Fx --> Moverse a escritorio x
 
-##Atajo unity
+## Atajo unity
 
 Control + alt + shift + flechas --> mover app
 
@@ -63,7 +63,7 @@ Contro + super + flechas --> ajustar app a un lado
 
 Super + numero --> atajo a esa app
 
-#Bloquear touchpad
+# Bloquear touchpad
 
 - Control + Shift derecho --> parar touchopad
 
@@ -75,7 +75,7 @@ Super + numero --> atajo a esa app
 
   - 1: on; 0: off
 
-#Cosas
+# Cosas
 
 Launcher --> https://albertlauncher.github.io (ctrl + espacio)
 
@@ -92,7 +92,7 @@ Multitarea --> super
     Manera B)
         - en teclado: skippy-xd
 
-#Apps interesantes
+# Apps interesantes
 
 Twitter:	
  - Birdie
@@ -108,29 +108,29 @@ Juegos:
 Calendario: 
  - gcalcli (https://github.com/insanum/gcalcli) 
 
-#Mas
+# Mas
 
-####fish o bash clasica como predeterminada
+#### fish o bash clasica como predeterminada
 
 chsh -s /usr/bin/fish
 
 chsh -s /bin/bash
 
-####optimizar ordenadores con ssd
+#### optimizar ordenadores con ssd
 
 https://slimbook.es/tutoriales/linux/93-optimizar-nuestro-ssd-en-linux
 	
-#Añadir los temas
+# Añadir los temas
 
 (no olvidar los update)
 
-###Iconos:
+### Iconos:
 
 sudo apt-add-repository ppa:numix/ppa
 
 sudo apt-get install numix-icon-theme-circle
 
-###Temas:
+### Temas:
 
 sudo apt-add-repository ppa:ravefinity-project/ppa
 
