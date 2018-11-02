@@ -30,5 +30,6 @@ Junto con ubuntu 16.04 (unity 7) parece que ha ido todo bien
 Junto con xfce hay problemillas:
   - Me hacen falta dos .conkyrc (tamaño de las letras)
   - Uno lo carga el inicio de xfce (conky -p 10 -c /home/manu/.conkyrc2)
-  - Otro en el archivo de configuracion de i3 (lo normal vamos)
+  - Otro en el archivo de configuracion de i3 (dado que se eligio como cargar el otro este podría ser solo "conky"?)
 
+Pendiente probar con GNOME ya que unity murió.
